@@ -1,0 +1,40 @@
+2026-03-17 17:36:51,308 INFO  [restartedMain] com.tpe.BookManagementAppApplication:Starting BookManagementAppApplication using Java 17.0.12 with PID 22640 (C:\Users\FTH er\Desktop\B390SQL\book-management-app\target\classes started by FTH er in C:\Users\FTH er\Desktop\B390SQL\book-management-app)
+2026-03-17 17:36:51,317 INFO  [restartedMain] com.tpe.BookManagementAppApplication:No active profile set, falling back to 1 default profile: "default"
+2026-03-17 17:36:51,439 INFO  [restartedMain] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor:Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-17 17:36:51,440 INFO  [restartedMain] org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor:For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-17 17:36:53,005 INFO  [restartedMain] org.springframework.data.repository.config.RepositoryConfigurationDelegate:Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-17 17:36:53,046 INFO  [restartedMain] org.springframework.data.repository.config.RepositoryConfigurationDelegate:Finished Spring Data repository scanning in 23 ms. Found 0 JPA repository interfaces.
+2026-03-17 17:36:54,120 INFO  [restartedMain] org.springframework.boot.tomcat.TomcatWebServer:Tomcat initialized with port 8080 (http)
+2026-03-17 17:36:54,140 INFO  [restartedMain] org.apache.catalina.core.StandardService:Starting service [Tomcat]
+2026-03-17 17:36:54,141 INFO  [restartedMain] org.apache.catalina.core.StandardEngine:Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-17 17:36:54,220 INFO  [restartedMain] org.springframework.boot.web.context.servlet.WebApplicationContextInitializer:Root WebApplicationContext: initialization completed in 2779 ms
+2026-03-17 17:36:54,740 INFO  [restartedMain] org.hibernate.orm.jpa:HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-17 17:36:54,897 INFO  [restartedMain] org.hibernate.orm.core:HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-17 17:36:55,936 INFO  [restartedMain] org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo:No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-17 17:36:56,006 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource:HikariPool-1 - Starting...
+2026-03-17 17:36:56,351 INFO  [restartedMain] com.zaxxer.hikari.pool.HikariPool:HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@80ea1b0
+2026-03-17 17:36:56,354 INFO  [restartedMain] com.zaxxer.hikari.HikariDataSource:HikariPool-1 - Start completed.
+2026-03-17 17:36:56,418 WARN  [restartedMain] org.hibernate.orm.deprecation:HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-17 17:36:56,461 INFO  [restartedMain] org.hibernate.orm.connections.pooling:HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/book_management]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.0
+	Default catalog/schema: book_management/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-17 17:36:57,265 INFO  [restartedMain] org.hibernate.orm.core:HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-17 17:36:57,278 INFO  [restartedMain] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean:Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-17 17:36:57,374 WARN  [restartedMain] org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration:spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-17 17:36:58,216 INFO  [restartedMain] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver:Exposing 1 endpoint beneath base path '/actuator'
+2026-03-17 17:36:58,353 INFO  [restartedMain] org.springframework.boot.tomcat.TomcatWebServer:Tomcat started on port 8080 (http) with context path '/'
+2026-03-17 17:36:58,369 INFO  [restartedMain] com.tpe.BookManagementAppApplication:Started BookManagementAppApplication in 8.189 seconds (process running for 9.247)
+2026-03-17 22:11:47,978 INFO  [SpringApplicationShutdownHook] org.springframework.boot.tomcat.GracefulShutdown:Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-17 22:11:48,089 INFO  [tomcat-shutdown] org.springframework.boot.tomcat.GracefulShutdown:Graceful shutdown complete
+2026-03-17 22:11:48,111 INFO  [SpringApplicationShutdownHook] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean:Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-17 22:11:48,122 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource:HikariPool-1 - Shutdown initiated...
+2026-03-17 22:11:48,130 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource:HikariPool-1 - Shutdown completed.
